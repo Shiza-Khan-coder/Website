@@ -1,0 +1,229 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(50deg, #53296d,rgb(234, 163, 234), #250434);
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+}
+
+.custom-navbar {
+    background: linear-gradient(1200deg, #53296d, rgb(234, 163, 234), #050007);
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+
+.nav-link {
+    color: white !important;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: #ffccff !important;
+}
+
+.list-unstyled a{
+text-decoration: none;
+color: white;
+font-weight: 600;
+}
+
+.footer-bottom-links a{
+ color: white;
+ font-weight: 600;
+
+}
+
+.hero-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(50deg, #53296d,rgb(234, 163, 234), #250434);
+    padding-top: 80px;
+    padding-bottom: 60px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Phone Image */
+.phone-wrapper {
+    position: relative;
+}
+
+.phone-img {
+    width: 280px;
+    max-width: 100%;
+    border: 4px solid #ff00cc;
+    border-radius: 30px;
+    box-shadow: 0 0 40px rgba(255, 0, 204, 0.6);
+}
+
+/* Heading */
+.hero-title {
+    font-size: 56px;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.hero-title span {
+ color: #250434;}
+
+ 
+
+.hero-text {
+    color: #cfcfcf;
+    margin-top: 20px;
+    font-size: 16px;
+    line-height: 1.6;
+    max-width: 450px;
+}
+
+.store-buttons img {
+    height: 45px;
+    margin-right: 10px;
+    margin-top: 10px;
+}
+
+
+.stats-bar {
+    margin-top: -60px;
+    padding: 30px 0;
+    position: relative;
+    z-index: 5;
+}
+
+.stats-bar .container {
+    background: linear-gradient(50deg, #53296d,rgb(234, 163, 234), #250434);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+}
+
+.stats-bar h2 {
+    color: #250434;
+    font-weight: 800;
+}
+
+.stats-bar p {
+    color: #ddd;
+    font-size: 14px;
+}
+
+.hero-text{
+    color: #250434;
+}
+
+.col-md-4 p{
+    font-weight: 600;
+}
+
+.card-section .card {
+    background: #9366af; 
+    border-radius: 20px;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-section .card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+}
+
+.card-section .card img {
+    width: 80px; 
+    height: 80px;
+    border-radius: 50%; 
+    object-fit: cover;
+    margin-bottom: 15px;
+    backdrop-filter: blur(8px); 
+    background: #a755551a;
+    padding: 10px;
+}
+.card-section .card .card-title {
+    color: #fff;
+    font-weight: 700;
+}
+
+.card-section .card .card-text {
+    color: #ddd;
+    font-size: 14px;
+}
+
+.card-section .card .btn {
+    background: #ff00cc;
+    border: none;
+    transition: background 0.3s ease;
+}
+
+.card-section .card .btn:hover {
+    background: #ff66dd;
+}
+
+
+.all {
+    display: block; 
+    font-size: 60px; 
+    font-weight: 1000;
+    text-align: center;
+    padding: 80px;
+
+    background: linear-gradient(90deg, #53296d, #ff00cc); 
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+}
+
+
+.section-text{
+    color: white;
+
+}
+
+.section-title{
+    color: rgb(50, 27, 50);
+    font-weight: 500;
+}
+
+.btn {
+    background-color: purple;
+}
+
+
+.form-control {
+    background-color: rgb(56, 41, 41);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white !important;
+}
+
+.form-control:hover {
+    background-color: rgba(154, 71, 71, 0.978);
+}
+.form-control::placeholder {
+    color: #e4cccc !important;
+    opacity: 1;
+}
+.form-control:focus {
+    background-color: #eaabfb !important;
+    border-color: #ff17e1 !important;
+    box-shadow: 0 0 10px rgb(224, 161, 216);
+    color: #250434 !important; 
+}
+
+
+
+
+@media (max-width: 992px) {
+    .card-section {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .card-section {
+        grid-template-columns: 1fr;
+    }
+}
